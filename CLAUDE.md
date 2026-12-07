@@ -47,6 +47,9 @@ Detaylı hafıza: `NOTLAR.md` (deney sonuçları, kullanıcı notları, kararlar
 
 - **Milli maçlar (12 Kasım 2026):** model/oran verisi yok; tahminler elle (UEFA sonuçları + Transfermarkt). AYRI dosya: `predictions/milli_<tarih>.csv` (kulüp defterine KARIŞTIRMA). TM için kullanıcı PC'sinde `py milli_pack.py ..\\matches_<tarih>_milli.txt`. ESPN paketi (sports-skills) bu maçları vermiyor; sonuçlar UEFA/Wikipedia'dan.
 
+- **Şampiyonlar Ligi (7 Aralık 2026):** model yok (model ligler içi; çapraz lig maçlarını bilmez), oran ve defter yok. Tahminler elle: `predictions/cl_<tarih>.csv` (AYRI dosya, kulüp defterine karışmaz). Veri: ESPN CL puan durumu (`sports-skills football get_season_standings --season_id=champions-league-2026`), FotMob CL xG, lig xG. Sonuç: ESPN `get_daily_schedule`, `src/milli_report.py` aynı biçimle çalışır (hg/ag doldur).
+- **Konteyner sıfırlandı (7 Aralık):** yeni konteynerde `pip install numpy pandas scipy requests beautifulsoup4 lxml sports-skills` gerekir; `requirements.txt` içindeki penaltyblog kurulumu `socks` hatası verir, kullanılmıyor, atla.
+
 ## Haftalık akış
 1. Kullanıcı maç listesi verir (metin/ekran görüntüsü). Takım adları football-data biçiminde (Fenerbahce, Besiktas, Man United, Ath Madrid...).
 2. Bulut: `cd src && python3 -W ignore match_pack.py <liste.txt> --no-tm --no-download` (model, form, FotMob xG notu, haberler). Önce `python3 refresh_data.py` ile veriyi yenile.
