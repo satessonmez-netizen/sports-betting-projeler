@@ -107,6 +107,7 @@ Biçim: tarih | takım | bilgi | tahmine etkisi. Haber/teknik direktör/motivasy
 - Büyük sürprizler: Atalanta 4-4 Inter, Marseille 2-3 Le Mans, Chelsea 1-4 Leeds, Amedspor 0-2 Rizespor (Yüksek), Man United 4-4 Villa.
 - **1 Aralık 2026 (Salı görevi):** yeni sonuç yok; defterde 98 kayıt, 96 geçerli, bekleyen 0, sayılar 26 Kasım ile aynı. 28-30 Kasım hafta sonu için tahmin yazılmadı (kullanıcı liste vermedi), bu yüzden işlenecek maç yok.
 - **8 Aralık 2026 (Salı görevi):** yeni sonuç yok; defterde 98 kayıt, 96 geçerli, bekleyen 0, sayılar değişmedi (kullanıcı 23 Kasım'dan beri kulüp maç listesi vermedi; 8-9 Aralık CL tahminleri `predictions/cl_2026-12-08.csv` ayrı dosyada). CSV'ler yenilendi.
+- **8 Aralık 2026 gecesi CL (ESPN skorları, 9 maç, elle tahmin, ayrı dosya):** yön 3/9, oynanacak seçim 7/9. Sonuçlar: Viking 3-2 Feyenoord, Villarreal 4-2 Sabah, AEK 3-3 Galatasaray, Roma 0-0 Sporting, Aston Villa 1-1 PSG, Barcelona 2-1 City, **Bayern 3-5 Slavia (Yüksek %80 kaçtı)**, United 1-1 Leipzig, Napoli 2-1 Brugge. 4 beraberlik. Çarşamba 9 maç bekliyor. n=9, sonuç çıkarılmaz.
 - Eski satırlar (12 Kasım, n=47) aşağıda:
 **12 Kasım 2026 itibarıyla (n=47 geçerli maç, 6-8 Kasım; 100'ün altında: SONUÇ ÇIKARILMAZ, sadece sayılar):**
 - İsabet: ben %68, piyasa %70, model %68. RPS: ben 0.1827, piyasa 0.1606, model 0.1790.
