@@ -106,6 +106,7 @@ Biçim: tarih | takım | bilgi | tahmine etkisi. Haber/teknik direktör/motivasy
 - Yalnız 21-23 Kasım haftası (n=49): isabet %65, RPS ben 0.1790, piyasa 0.1754, model 0.1804. **Sakat/ceza formülü (n=47) RPS 0.1881: benim ve modelin ikisinden de kötü.** Formülün işe yaradığına dair kanıt yok, n küçük, gürültü payı büyük. 100+ maçta yeniden bak, gerekirse gamma düşür ya da kaldır.
 - Büyük sürprizler: Atalanta 4-4 Inter, Marseille 2-3 Le Mans, Chelsea 1-4 Leeds, Amedspor 0-2 Rizespor (Yüksek), Man United 4-4 Villa.
 - **1 Aralık 2026 (Salı görevi):** yeni sonuç yok; defterde 98 kayıt, 96 geçerli, bekleyen 0, sayılar 26 Kasım ile aynı. 28-30 Kasım hafta sonu için tahmin yazılmadı (kullanıcı liste vermedi), bu yüzden işlenecek maç yok.
+- **8 Aralık 2026 (Salı görevi):** yeni sonuç yok; defterde 98 kayıt, 96 geçerli, bekleyen 0, sayılar değişmedi (kullanıcı 23 Kasım'dan beri kulüp maç listesi vermedi; 8-9 Aralık CL tahminleri `predictions/cl_2026-12-08.csv` ayrı dosyada). CSV'ler yenilendi.
 - Eski satırlar (12 Kasım, n=47) aşağıda:
 **12 Kasım 2026 itibarıyla (n=47 geçerli maç, 6-8 Kasım; 100'ün altında: SONUÇ ÇIKARILMAZ, sadece sayılar):**
 - İsabet: ben %68, piyasa %70, model %68. RPS: ben 0.1827, piyasa 0.1606, model 0.1790.
